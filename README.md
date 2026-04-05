@@ -1,16 +1,58 @@
-# React + Vite
+# e-commerce_site
+Class e-commerce project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+A modern ecommerce application built with React and Vite, featuring product listings, shopping cart functionality, and user authentication.
 
-Currently, two official plugins are available:
+## Features
+- Product catalog with detailed product pages
+- Shopping cart with context management
+- User authentication (login component)
+- Responsive design
+- Fast development with Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React 19
+- Vite
+- React Router DOM
+- ESLint for code quality
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
 
-## Expanding the ESLint configuration
+### Installation
+1. Clone the repository
+```bash
+git clone https://github.com/aasma-akhtar/e-commerce_site.git
+cd e-commerce_site
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Start the development server
+```bash
+npm run dev
+```
+
+4. Open [http://localhost:5173](http://localhost:5173) in your browser
+
+### Build for Production
+```bash
+npm run build
+```
+
+## Project Structure
+```
+src/
+├── components/     # Reusable UI components
+├── pages/         # Page components
+├── context/       # React context for state management
+├── data/          # Static data (products)
+└── assets/        # Static assets
+```
