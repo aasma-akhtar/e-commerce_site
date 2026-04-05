@@ -1,0 +1,796 @@
+.container {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 24px;
+  width: 300px;
+  overflow: hidden;
+  transition: 0.4s;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.card-hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #f59e0b;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.imageContainer {
+  height: 180px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.image-hover {
+  transform: scale(1.1);
+}
+
+.content {
+  padding: 18px;
+}
+
+.categoryTag {
+  background: #e0e7ff;
+  color: #4338ca;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 20px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.ratingContainer {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.stars {
+  color: gold;
+}
+
+.reviewCount {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.priceContainer {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.originalPrice {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.discount {
+  background: #bbf7d0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.features {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.feature {
+  background: #f1f5f9;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.buttonAdded {
+  background: #10b981;
+}
+
+.deliveryInfo {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #64748b;
+}
+.interactionBox {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.userText {
+  font-size: 14px;
+  color: #1e293b;
+  margin-top: 5px;
+}
+
+/* Background toggle */
+.darkBg {
+  background: linear-gradient(135deg, #1e293b, #020617);
+}
+.productsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+.container {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  box-sizing: border-box;
+
+  background: rgba(0, 0, 0, 0.3);  /* dark glass */
+  backdrop-filter: blur(10px);
+
+  color: white;
+}
+/* Logo */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.7;
+}
+.footer {
+  width: 100%;
+  background: #0f172a; /* same as header */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.loginBox {
+  text-align: center;
+  color: white;
+  margin-top: 10px;
+}
+
+.loginBtn {
+  margin-top: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.loginBtn:hover {
+  opacity: 0.9;
+}
+/* Login Page */
+.loginPage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* Buttons */
+.loginBtn, .logoutBtn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.logoutBtn {
+  display: block;
+  margin: 20px auto;
+}
+.loginBox {
+  text-align: center;
+  color: white;
+  margin-top: 10px;
+}
+
+.navBtn {
+  margin-left: 20px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.navBtn:hover {
+  opacity: 0.8;
+}
+/* Login Page */
+.loginPage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* Buttons */
+.loginBtn, .logoutBtn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.logoutBtn {
+  display: block;
+  margin: 20px auto;
+}
+.loginPage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+.loginPage h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.loginPage span {
+  font-weight: bold;
+}
+
+.loginBtn {
+  margin-top: 15px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.loginBtn:hover {
+  opacity: 0.9;
+}
+.loginPage {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.loginCard {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px 30px;
+  border-radius: 16px;
+  width: 320px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.loginTitle {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.loginSubtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* Inputs */
+.loginInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Button */
+.loginBtn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.loginBtn:hover {
+  background: #1d4ed8;
+}
+
+/* Footer */
+.loginFooter {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.loginFooter span {
+  color: #93c5fd;
+  cursor: pointer;
+}
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.counter button {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.counter span {
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+.aboutPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+/* Card */
+.aboutCard {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 500px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.aboutCard h1 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+/* Text */
+.aboutText {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+/* Features */
+.aboutFeatures {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.aboutItem {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  flex: 1;
+}
+.contactPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+/* Card */
+.contactCard {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.contactCard h1 {
+  margin-bottom: 10px;
+}
+
+.contactText {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* Inputs */
+.contactInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+.contactBtn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contactBtn:hover {
+  background: #1d4ed8;
+}
+
+/* Footer text */
+.contactInfo {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+.detailsPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.detailsCard {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+}
+
+.detailsCard img {
+  width: 200px;
+  border-radius: 10px;
+}
+.specs {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.specs h3 {
+  margin-bottom: 8px;
+}
+
+.specs p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.usersPage {
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.usersContainer {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.userCard {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 12px;
+  width: 220px;
+}
+.postsPage {
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.postsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.postCard {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 12px;
+  width: 250px;
+}
+.loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.error {
+  text-align: center;
+  font-size: 18px;
+  color: red;
+  margin-top: 20px;
+}
+.listContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.listItem {
+  padding: 10px;
+  background: #ffffff20;
+  border-radius: 8px;
+  text-align: center;
+}
+.cartPage {
+  padding: 20px;
+  text-align: center;
+}
+
+.cartContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.cartCard {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  gap: 15px;
+}
+
+.cartCard img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cartDetails {
+  text-align: left;
+  flex: 1;
+}
+
+.price {
+  color: #666;
+}
+
+.qty {
+  font-weight: bold;
+}
+
+.itemTotal {
+  color: green;
+  font-weight: bold;
+}
+
+.cartSummary {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.emptyCart {
+  margin-top: 20px;
+  font-size: 18px;
+  color: gray;
+}
+.cartIcon {
+  margin-left: 15px;
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.cartIcon:hover {
+  transform: scale(1.1);
+}
+.loginInput {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.loginPage {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.loginBox {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.loginBox h1 {
+  margin-bottom: 10px;
+}
+
+.loginBox h2 {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.loginBox input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.loginBox input:focus {
+  border-color: #6a11cb;
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #6a11cb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.loginBtn:hover {
+  background: #4e0fb3;
+}
